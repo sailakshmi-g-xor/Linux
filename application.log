@@ -1,0 +1,4 @@
+INFO:Application started
+ERROR: Database connection failed
+WARNING: High memory usage
+CRITICAL: server unavailable:
