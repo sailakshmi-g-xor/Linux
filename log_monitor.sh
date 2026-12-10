@@ -17,7 +17,7 @@ fi
 echo "Monitoring started...."
 echo "Press Ctrl+C to stop..."
 
-tail -n 0 -F "$LOG_FILE" | while read r line
+tail -n 0 -F "$LOG_FILE" | while IFS= read -r line
 do
 	if echo "$line" | grep -Eqi "error|failed|critical|warning"; then
 	   echo "[Alert]:$(date '+%Y-%m-%d %H:%M:%S')"
